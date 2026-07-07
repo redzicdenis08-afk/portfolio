@@ -2,6 +2,8 @@
 
 Personal site. Founder and AI systems builder.
 
+*Last Updated: July 2026*
+
 A fast, hand-built single page: who I am, what I'm building, and how to reach me. No framework, no build step, no template.
 
 ## Stack
